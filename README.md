@@ -16,7 +16,7 @@ A simple tracker built in Google Sheets to record daily activities and review pr
  
 | File | Description |
 | --- | --- |
-| `Daily-Tracker.xlsx` | Offline copy of the full spreadsheet |
+| `Habit-Tracker-Dashboard.xlsx` | Offline copy of the full spreadsheet |
 | `README.md` | Project overview and instructions |
  
 ## How to use
@@ -25,5 +25,5 @@ A simple tracker built in Google Sheets to record daily activities and review pr
 2. Select **File > Make a copy** to get your own editable version.
 3. Add your entries each day.
  
-You can also download `Daily-Tracker.xlsx` and open it in Excel or LibreOffice.
+You can also download `Habit-Tracker-Dashboard.xlsx` and open it in Excel or LibreOffice.
  
